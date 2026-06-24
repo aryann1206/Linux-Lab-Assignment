@@ -1,0 +1,19 @@
+Question 4 – File Access and I/O Investigation
+
+Open Files Identified:
+The lsof command was used to display open files and active processes in the system.
+
+File Descriptor Observations:
+The lsof -p $$ command displayed file descriptors associated with the current shell process, including standard input, output, and error streams.
+
+Output Redirection:
+The command "echo Hello Linux > output.txt" redirected standard output into a file.
+
+Error Redirection:
+The command "ls abc 2> error.txt" redirected the error message into a separate file.
+
+Resource Limits:
+The ulimit -a command displayed resource limits such as maximum open files, stack size, and process limits.
+
+Explanation of Linux File I/O:
+Linux manages file I/O using file descriptors. Standard input (0), standard output (1), and standard error (2) are used by processes to interact with files and devices. Redirection allows output and errors to be stored in files instead of being displayed on the terminal.

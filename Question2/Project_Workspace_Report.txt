@@ -1,0 +1,22 @@
+Directory Structure Created:
+project_workspace/
+└── docs/
+    └── plan.txt
+
+Permissions Before Modification:
+Default permissions assigned by the system.
+
+Permissions After Modification:
+chmod 750 gives:
+Owner: read, write, execute
+Group: read, execute
+Others: no access
+
+Ownership Details:
+The workspace is owned by the current user and group.
+
+Umask Value:
+The umask command displays the default permission mask used when creating files and directories.
+
+Explanation:
+Permissions protect project data by restricting access to authorized users only. The chmod 750 setting allows the owner full control, grants limited access to the group, and blocks all other users.

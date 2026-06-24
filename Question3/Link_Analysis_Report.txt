@@ -1,0 +1,19 @@
+Question 3 – File System and Link Analysis
+
+Inode Numbers:
+The original file and hard link shared the same inode number, indicating they reference the same data on disk. The symbolic link had a different inode number.
+
+Comparison Between Hard Link and Symbolic Link:
+A hard link points directly to the file inode and remains valid even if the original filename is deleted.
+A symbolic link stores the path to the original file and becomes invalid if the original file is removed.
+
+Effect of Deleting Original File:
+After deleting original.txt, hardlink.txt continued to access the file contents successfully.
+The symbolic link became broken because its target no longer existed.
+
+Metadata Collected:
+The stat command was used to collect inode numbers, permissions, ownership information, file size, and timestamps.
+
+Conclusion:
+Hard links provide direct access to file data and remain functional after deleting the original filename. Symbolic links depend on the existence of the target file and break when the target is removed.
+

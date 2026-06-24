@@ -1,0 +1,17 @@
+Command: whoami
+Observation: Displays the currently logged-in username.
+
+Command: id
+Observation: Displays user ID, group ID, and groups associated with the account.
+
+Command: echo $SHELL
+Observation: Shows the current shell being used.
+
+Command: pwd
+Observation: Displays the current working directory.
+
+Command: ls -la
+Observation: Lists all files and directories, including hidden files.
+
+Command: ping -c 4 google.com
+Observation: Verifies network connectivity by sending packets to Google's server.
